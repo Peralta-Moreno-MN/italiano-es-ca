@@ -58,6 +58,14 @@ entrada: ⟦Ya entiendes bastante italiano. Este módulo convierte esa comprensi
 
 ⟦La s entre vocales varía por regiones (en el sur es siempre sorda). Sonora es la opción más extendida en el norte y la que ya tienes por el catalán.¦La s entre vocals varia segons la regió (al sud és sempre sorda). La sonora és l'opció més estesa al nord i la que ja tens pel català.⟧
 
+:::tip EN
+⟦Varios sonidos ya los tienes: {ciao} como *cheese*, {gelato} como *jam*, {pesce} como *she*, {vino} como *very*. Y {scuola}, {Spagna}, {studente} empiezan sin e, igual que *school, Spain, student*.¦Diversos sons ja els tens: {ciao} com *cheese*, {gelato} com *jam*, {pesce} com *she*, {vino} com *very*. I {scuola}, {Spagna}, {studente} comencen sense e, igual que *school, Spain, student*.⟧
+:::
+
+:::tip FR
+⟦{gn} suena como en *champagne*, y la s de {rosa} como la de *rose*. Pero {ch} es k, no la de *chat*, y {gi} lleva una d delante que *je* no tiene.¦{gn} sona com a *champagne*, i la s de {rosa} com la de *rose*. Però {ch} és k, no la de *chat*, i {gi} porta una d al davant que *je* no té.⟧
+:::
+
 ⟦### Consonantes dobles [N]¦### Consonants dobles [N]⟧
 
 ⟦Es el rasgo que más delata a un hispanohablante y el que cambia significados. Una doble no se pronuncia más fuerte: **se sostiene**. Cierras la boca, esperas un instante y sueltas. La vocal de delante se acorta: {pala} tiene la primera a larga, {palla} la tiene corta.¦És el tret que més delata qui ve del castellà o del català, i el que canvia significats. Una doble no es pronuncia més fort: **se sosté**. Tanques la boca, esperes un instant i deixes anar. La vocal de davant s'escurça: {pala} té la primera a llarga, {palla} la té curta.⟧
@@ -96,6 +104,10 @@ caro carro
 fato fatto
 copia coppia
 tuta tutta
+:::
+
+:::tip EN
+⟦En inglés no hay dobles dentro de una palabra simple, pero sí al juntar dos: *book-case, ten nights, black cat*. Esa consonante sostenida es exactamente la de {ecco} y {nonno}.¦En anglès no hi ha dobles dins d'una paraula simple, però sí en ajuntar-ne dues: *book-case, ten nights, black cat*. Aquesta consonant sostinguda és exactament la d'{ecco} i {nonno}.⟧
 :::
 
 ⟦**Cómo adivinar dónde hay doble al escribir.** Las dobles suelen ser restos de un grupo latino que tus lenguas cultas conservan:¦**Com endevinar on hi ha doble quan escrius.** Les dobles solen ser restes d'un grup llatí que les teves llengües cultes conserven:⟧
@@ -274,6 +286,14 @@ escuela / escola => scuola
 | spegnere | apagar | scarpa | zapato / sabata |
 | bisogno | necesidad / necessitat | soldi | dinero / diners |
 
+:::tip FR
+⟦Rescata parte de la lista anterior: {insieme} = *ensemble*, {troppo} = *trop*, {fratello} = *frère*, {sorella} = *sœur*. Y más: {burro} = *beurre*, {gamba} = *jambe*, {giorno} = *jour*, {domani} = *demain*.¦Rescata part de la llista anterior: {insieme} = *ensemble*, {troppo} = *trop*, {fratello} = *frère*, {sorella} = *sœur*. I més: {burro} = *beurre*, {gamba} = *jambe*, {giorno} = *jour*, {domani} = *demain*.⟧
+:::
+
+:::tip EN
+⟦{burro} es *butter*, {nipote} se parece a *nephew* y {carota} es *carrot*. En cambio, {libreria} es librería, no *library* ({biblioteca}), y {parenti} son parientes, no *parents* ({genitori}).¦{burro} és *butter*, {nipote} s'assembla a *nephew* i {carota} és *carrot*. En canvi, {libreria} és llibreria, no *library* ({biblioteca}), i {parenti} són parents, no *parents* en anglès ({genitori}).⟧
+:::
+
 ⟦### Falsos amigos que te cruzarás la primera semana [!]¦### Falsos amics que et trobaràs la primera setmana [!]⟧
 
 ⟦| IT | Significa | No es | Para eso se dice |¦| IT | Significa | No és | Per a això es diu |⟧
@@ -354,6 +374,10 @@ escuela / escola => scuola
 | la domenica | el domingo | el diumenge |
 | la macchina | el coche | el cotxe |
 
+:::tip FR
+⟦Da el género correcto de {il latte} (*le lait*), {il sale} (*le sel*), {il sangue} (*le sang*) y {il miele} (*le miel*). Falla en {il fiore} (*la fleur*), {il dente} (*la dent*) y {l'estate}, que en francés es masculino (*l'été*).¦Dona el gènere correcte de {il latte} (*le lait*), {il sale} (*le sel*), {il sangue} (*le sang*) i {il miele} (*le miel*). Falla a {il fiore} (*la fleur*), {il dente} (*la dent*) i {l'estate}, que en francès és masculí (*l'été*).⟧
+:::
+
 ⟦### Posesivos: artículo como en catalán, familia como en español¦### Possessius: article com en català, família com en castellà⟧
 
 ⟦- Con artículo: {il mio libro}, {la mia casa}, {i miei amici}, {le tue chiavi}. Como *el meu llibre, la meva casa*. [CA]¦- Amb article: {il mio libro}, {la mia casa}, {i miei amici}, {le tue chiavi}. Com *el meu llibre, la meva casa*. [CA]⟧
@@ -370,6 +394,10 @@ escuela / escola => scuola
 ⟦| su (de ellos) | {il loro} | {la loro} | {i loro} | {le loro} |¦| seu (d'ells) | {il loro} | {la loro} | {i loro} | {le loro} |⟧
 
 ⟦{loro} no cambia y siempre lleva artículo: {la loro madre}.¦{loro} no canvia i sempre porta article: {la loro madre}.⟧
+
+:::tip FR
+⟦{Loro} es *leur*: {il loro libro} = *leur livre*. Solo añade el artículo.¦{Loro} és *leur*: {il loro libro} = *leur livre*. Només afegeix-hi l'article.⟧
+:::
 
 ⟦:::drill nom Artículos, plurales y posesivos¦:::drill nom Articles, plurals i possessius⟧
 los estudiantes / els estudiants => gli studenti
@@ -453,6 +481,10 @@ la cuenta, por favor / el compte, si us plau => il conto per favore | il conto p
 ⟦- **Usted** = {Lei}, con verbo en tercera persona, como *usted* y *vostè*: {Lei è di qui?} El plural es {voi} tanto para amigos como para desconocidos. [=]¦- **Vostè** = {Lei}, amb verb en tercera persona, com *vostè* i *usted*: {Lei è di qui?} El plural és {voi} tant per a amics com per a desconeguts. [=]⟧
 ⟦- **Futuro inmediato** [!]: «voy a comer» con idea de plan es simplemente {mangio} o {adesso mangio}. {Vado a mangiare} implica que te desplazas. Y *vaig menjar* es pasado: no tiene nada que ver.¦- **Futur immediat** [!]: *voy a comer* o *ara menjaré* és simplement {adesso mangio}. {Vado a mangiare} implica que et desplaces. I compte amb *vaig menjar*, que és passat: no hi té res a veure.⟧
 
+:::tip FR
+⟦{Ho fame}, {ho freddo}, {ho trent'anni} son *j'ai faim, j'ai froid, j'ai trente ans*: el verbo es «haber», no «tener». Y {finiscono} recuerda a *finissent*.¦{Ho fame}, {ho freddo}, {ho trent'anni} són *j'ai faim, j'ai froid, j'ai trente ans*: el verb és «haver», no «tenir». I {finiscono} recorda *finissent*.⟧
+:::
+
 ⟦:::drill pres Presente: de tu cabeza al italiano¦:::drill pres Present: del teu cap a l'italià⟧
 Tengo 30 años / Tinc 30 anys => ho trent'anni | ho trenta anni | ho 30 anni
 Estoy cansado / Estic cansat => sono stanco | sono stanca
@@ -506,6 +538,10 @@ Pueden venir mañana / Poden venir demà => possono venire domani
 ⟦1. **Ciudad, {a}; país, {in}**. Da igual si estás o vas. ~~In Roma~~, ~~a Italia~~.¦1. **Ciutat, {a}; país, {in}**. Tant és si hi ets o hi vas. ~~In Roma~~, ~~a Italia~~.⟧
 ⟦2. **Sin «a» ante personas**. El catalán normativo ya lo hace: *veig la Maria* → {vedo Maria}. El error ~~vedo a Maria~~ viene solo del español.¦2. **Sense «a» davant de persones**. El català normatiu ja ho fa: *veig la Maria* → {vedo Maria}. L'error ~~vedo a Maria~~ ve del castellà.⟧
 
+:::tip FR
+⟦Aquí es tu mejor aliado. {A Roma, in Italia} = *à Rome, en Italie*. {Vado da Marta} = *je vais chez Marta*. {Studio da due mesi} = *j'étudie depuis deux mois*, también en presente. Solo falla el origen: *je viens de* es {vengo da}.¦Aquí és el teu millor aliat. {A Roma, in Italia} = *à Rome, en Italie*. {Vado da Marta} = *je vais chez Marta*. {Studio da due mesi} = *j'étudie depuis deux mois*, també en present. Només falla l'origen: *je viens de* és {vengo da}.⟧
+:::
+
 ⟦:::drill prep Preposiciones¦:::drill prep Preposicions⟧
 Vivo en Bolonia / Visc a Bolonya => vivo a bologna | abito a bologna
 Voy a Italia / Vaig a Itàlia => vado in italia
@@ -535,6 +571,10 @@ Nos vemos a las nueve / Ens veiem a les nou => ci vediamo alle nove
 ⟦- Posición como en español: delante del verbo conjugado, pegado al infinitivo. {Lo voglio comprare} o {voglio comprarlo}. El infinitivo pierde la e. [=]¦- Posició coneguda: davant del verb conjugat, enganxat a l'infinitiu. {Lo voglio comprare} o {voglio comprarlo}. L'infinitiu perd la e, i no hi ha guionet. [=]⟧
 ⟦- {Lo} y {la} se apostrofan: {l'ho visto}, {l'aspetto}. {Li} y {le}, nunca. [CA]¦- {Lo} i {la} s'apostrofen: {l'ho visto}, {l'aspetto}. {Li} i {le}, mai. [CA]⟧
 ⟦- Los combinados ({me lo}, {glielo}, {ce ne}) llegan en el módulo 2.¦- Els combinats ({me lo}, {glielo}, {ce ne}) arriben al mòdul 2.⟧
+
+:::tip FR
+⟦{Ne} y {ci} son *en* e *y*: {ne voglio due} = *j'en veux deux*; {ci vado} = *j'y vais*.¦{Ne} i {ci} són *en* i *y*: {ne voglio due} = *j'en veux deux*; {ci vado} = *j'y vais*.⟧
+:::
 
 :::drill pron Lo, ne, ci
 ¿Vas a Roma? Sí, voy mañana / Sí, hi vaig demà ⟦(solo la respuesta)¦(només la resposta)⟧ => sì ci vado domani
@@ -569,6 +609,10 @@ No las conozco / No les conec => non le conosco
 ⟦| Ieri ho mangiato una pizza. | Ayer comí una pizza | Buscar otro tiempo para «ayer» |¦| Ieri ho mangiato una pizza. | Ahir vaig menjar una pizza | Buscar un altre temps per a «ahir» |⟧
 
 ⟦Buena noticia: en la conversación este tiempo cubre *he comido*, *comí* y *vaig menjar*. Con {ieri} y con {nel 2010}, igual. En el sur oirás además el passato remoto ({mangiai}); por ahora basta con reconocerlo.¦Bona notícia: en la conversa aquest temps cobreix *he menjat*, *vaig menjar* i *comí*. Amb {ieri} i amb {nel 2010}, igual. Al sud sentiràs a més el passato remoto ({mangiai}); de moment n'hi ha prou de reconèixer-lo.⟧
+
+:::tip FR
+⟦La novedad deja de serlo: *je suis allé, elle est arrivée, je me suis réveillée* eligen el mismo auxiliar y concuerdan igual que {sono andato}, {è arrivata}, {mi sono svegliata}.¦La novetat deixa de ser-ho: *je suis allé, elle est arrivée, je me suis réveillée* trien el mateix auxiliar i concorden igual que {sono andato}, {è arrivata}, {mi sono svegliata}.⟧
+:::
 
 ⟦:::drill pas Pasado¦:::drill pas Passat⟧
 He comido bien / He menjat bé => ho mangiato bene

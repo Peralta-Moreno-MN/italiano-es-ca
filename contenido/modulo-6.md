@@ -30,6 +30,14 @@ entrada: ⟦400 horas de detalle. Ya no cometes errores: cometes rarezas. Este m
 
 ⟦{Ormai} merece práctica propia: no es «ya» sin más. {È già tardi} informa; {ormai è tardi} añade «y no hay nada que hacer».¦{Ormai} mereix pràctica pròpia: no és «ja» i prou. {È già tardi} informa; {ormai è tardi} hi afegeix «i no hi ha res a fer».⟧ [N]
 
+:::tip FR
+⟦{Ormai} se acerca a *désormais*, {figurati} a *figure-toi* y {macché} a *mais non*.¦{Ormai} s'acosta a *désormais*, {figurati} a *figure-toi* i {macché} a *mais non*.⟧
+:::
+
+:::tip EN
+⟦{Ormai} es a menudo *by now*: {ormai lo sanno tutti} = *by now everyone knows*.¦{Ormai} és sovint *by now*: {ormai lo sanno tutti} = *by now everyone knows*.⟧
+:::
+
 :::drill part ⟦Elige la partícula¦Tria la partícula⟧
 Non ti scusare, ___! (= ¡no hay de qué!, qué va / i ara!) => figurati
 Entra ___, la porta è aperta. (permiso amable / permís amable) => pure
@@ -116,6 +124,10 @@ Contento? ___! Furioso! (¡qué va! / i ara!) => macché
 | ~~Arrivare ad essere~~ | {Diventare}, {finire per essere} |
 
 ⟦**Devenir, volverse, ponerse, quedarse**: el español reparte el cambio entre muchos verbos. El italiano usa {diventare} o un verbo propio: {arrossire} (ponerse rojo), {invecchiare}, {impazzire} (volverse loco), {ammutolire} (quedarse mudo), {rimanere stupito} (quedarse sorprendido).¦**Esdevenir, tornar-se, posar-se, quedar-se**: les teves llengües reparteixen el canvi entre molts verbs. L'italià fa servir {diventare} o un verb propi: {arrossire} (posar-se vermell), {invecchiare}, {impazzire} (tornar-se boig), {ammutolire} (quedar-se mut), {rimanere stupito} (quedar-se sorprès).⟧
+
+:::tip EN
+⟦El italiano usa anglicismos con sentido propio: {il box} es el garaje, {gli slip} la ropa interior, {il golf} también un jersey, {lo spot} un anuncio, {il mister} el entrenador y {lo smart working} el teletrabajo. Pronúncialos a la italiana.¦L'italià fa servir anglicismes amb sentit propi: {il box} és el garatge, {gli slip} la roba interior, {il golf} també un jersei, {lo spot} un anunci, {il mister} l'entrenador i {lo smart working} el teletreball. Pronuncia'ls a la italiana.⟧
+:::
 
 ## ⟦Ironía, cortesía y lo que no se dice¦Ironia, cortesia i el que no es diu⟧ {#ironia}
 

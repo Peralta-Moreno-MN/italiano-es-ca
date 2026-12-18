@@ -63,6 +63,14 @@ entrada: ⟦150 horas para dejar de traducir. El sistema de tiempos se completa 
 - ⟦En conversación, el doble imperfetto sustituye a la imposible: {se lo sapevo, venivo}. Reconócelo, y úsalo solo entre amigos.¦En conversa, el doble imperfetto substitueix la impossible: {se lo sapevo, venivo}. Reconeix-lo, i fes-lo servir només entre amics.⟧ [N]
 - ⟦«Ojalá» = {magari} + imperfecto de subjuntivo: {magari fosse vero!} «Como si» = {come se fosse}.¦«Tant de bo» = {magari} + imperfet de subjuntiu: {magari fosse vero!} «Com si» = {come se fosse}.⟧
 
+:::tip EN
+⟦La hipótesis imposible tiene el mismo esqueleto: *if I had known, I would have come* = {se l'avessi saputo, sarei venuto}. Pero *he said he would come* te engaña igual que tus lenguas: {ha detto che sarebbe venuto}.¦La hipòtesi impossible té el mateix esquelet: *if I had known, I would have come* = {se l'avessi saputo, sarei venuto}. Però *he said he would come* t'enganya igual que les teves llengües: {ha detto che sarebbe venuto}.⟧
+:::
+
+:::tip FR
+⟦Cuidado: *si j'avais su* lleva indicativo. El italiano pide subjuntivo, como tus lenguas: {se avessi saputo}. Tampoco *il a dit qu'il viendrait* sirve de modelo.¦Compte: *si j'avais su* porta indicatiu. L'italià demana subjuntiu, com les teves llengües: {se avessi saputo}. Tampoc *il a dit qu'il viendrait* serveix de model.⟧
+:::
+
 :::drill hip ⟦Completa con la forma correcta¦Completa amb la forma correcta⟧
 Se (io, avere) ___ più soldi, viaggerei. => avessi
 Se l'avessi saputo, (io, venire) ___ ___. => sarei venuto | sarei venuta
@@ -124,6 +132,10 @@ Se fossi in te, glielo (dire) ___. => direi
 
 ⟦**La conjugación que más se usa**¦**La conjugació més usada**⟧: {ce la faccio}, {ce la fai}, {ce la fa}, {ce la facciamo}, {ce la fate}, {ce la fanno}. {Ce la farai!} {Non ce la faccio più.}
 
+:::tip FR
+⟦{Me ne vado} = *je m'en vais*. {Ce l'ha con me} = *il m'en veut*. {Me ne frego} = *je m'en fiche*. {Ho fatto riparare la macchina} = *j'ai fait réparer la voiture*.¦{Me ne vado} = *je m'en vais*. {Ce l'ha con me} = *il m'en veut*. {Me ne frego} = *je m'en fiche*. {Ho fatto riparare la macchina} = *j'ai fait réparer la voiture*.⟧
+:::
+
 :::drill pron ⟦Pronominales, pasiva y causativo¦Pronominals, passiva i causatiu⟧
 ¡Lo he conseguido! / Me n'he sortit! => ce l'ho fatta
 Me voy / Me'n vaig => me ne vado
@@ -142,6 +154,14 @@ No puedo más / No puc més => non ne posso più | non ce la faccio più
 - ⟦**Participio absoluto**: {finita la cena, siamo usciti}; {arrivati a casa, ci siamo riposati}. [=]¦**Participi absolut**: {finita la cena, siamo usciti}; {arrivati a casa, ci siamo riposati}. [=]⟧
 - ⟦**Dopo + infinitivo compuesto**: {dopo aver mangiato}, nunca ~~dopo di mangiare~~. Pero {prima di mangiare}. [!]¦**Dopo + infinitiu compost**: {dopo aver mangiato}, mai ~~dopo di mangiare~~. Però {prima di mangiare}. [!]⟧
 - ⟦**Infinitivo como nombre**: {il mangiare}, {nel parlare}, {col passare del tempo}.¦**Infinitiu com a nom**: {il mangiare}, {nel parlare}, {col passare del tempo}.⟧
+
+:::tip FR
+⟦{Dopo aver mangiato} es *après avoir mangé*, y {dopo essere uscito}, *après être sorti*.¦{Dopo aver mangiato} és *après avoir mangé*, i {dopo essere uscito}, *après être sorti*.⟧
+:::
+
+:::tip EN
+⟦*I saw Marco leaving* no se calca con gerundio: {ho visto Marco uscire}. Tampoco el sujeto en *-ing*: *smoking is bad* es {fumare fa male}.¦*I saw Marco leaving* no es calca amb gerundi: {ho visto Marco uscire}. Tampoc el subjecte en *-ing*: *smoking is bad* és {fumare fa male}.⟧
+:::
 
 ## ⟦Passato remoto: reconocerlo¦Passato remoto: reconèixer-lo⟧ {#remoto}
 
@@ -177,6 +197,10 @@ No puedo más / No puc més => non ne posso più | non ce la faccio più
 
 ⟦{Mi manchi} funciona como «me gustas»: quien falta es el sujeto. {Ti manco?} = ¿me echas de menos? El catalán *em faltes* te da la estructura.¦{Mi manchi} funciona com *em faltes*: qui falta és el subjecte. {Ti manco?} = em trobes a faltar?⟧ [!]
 
+:::tip FR
+⟦{Mi manchi} es exactamente *tu me manques*. Y {ci vuole tempo} se parece a *il faut du temps*.¦{Mi manchi} és exactament *tu me manques*. I {ci vuole tempo} s'assembla a *il faut du temps*.⟧
+:::
+
 ### ⟦Falsos amigos de B2¦Falsos amics de B2⟧ [!]
 
 | IT | ⟦Significa¦Significa⟧ | ⟦Para lo que creías¦Per al que et pensaves⟧ |
@@ -190,6 +214,10 @@ No puedo más / No puc més => non ne posso più | non ce la faccio più
 | spalla | ⟦hombro¦espatlla⟧ | schiena ⟦(espalda)¦(esquena)⟧ |
 
 ⟦{Spalla} y {schiena}: aquí *espatlla* y *esquena* te lo dan resuelto; el español te engaña.¦{Spalla} i {schiena}: *espatlla* i *esquena* t'ho donen resolt; el castellà (*espalda*) t'enganya.⟧ [CA]
+
+:::tip EN
+⟦Si el inglés es tu lengua de trabajo, cuidado: {attualmente} es «ahora», no *actually* ({in realtà}); {eventualmente} es «si se da el caso», no *eventually* ({alla fine}); {educato} es «bien educado», no *educated* ({istruito}); {argomento} es «tema», no *argument* ({discussione}, {lite}).¦Si l'anglès és la teva llengua de feina, compte: {attualmente} és «ara», no *actually* ({in realtà}); {eventualmente} és «si s'escau», no *eventually* ({alla fine}); {educato} és «ben educat», no *educated* ({istruito}); {argomento} és «tema», no *argument* ({discussione}, {lite}).⟧
+:::
 
 ## ⟦Conectar un discurso¦Connectar un discurs⟧ {#conectores}
 

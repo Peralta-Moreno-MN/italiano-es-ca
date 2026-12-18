@@ -44,6 +44,10 @@ entrada: ⟦250 horas en las que la gramática casi se acaba y empieza el estilo
 
 ⟦No calques el reparto español de *ayer comí / hoy he comido*: {ieri ho mangiato} es lo normal.¦Pensa en el remoto com en el *passat simple* català: viu a l'escriptura, rar en la conversa.⟧ [CA]
 
+:::tip FR
+⟦El reparto escrito y hablado es el del *passé simple*: *il prit, il vint* en la novela; *il a pris, il est venu* en la calle. {Prese}, {venne} frente a {ha preso}, {è venuto}.¦El repartiment escrit i parlat és el del *passé simple*: *il prit, il vint* a la novel·la; *il a pris, il est venu* al carrer. {Prese}, {venne} davant de {ha preso}, {è venuto}.⟧
+:::
+
 :::drill rem ⟦Pasa al passato remoto¦Passa al passato remoto⟧
 (lui, nascere) ___ a Torino nel 1919. => nacque
 (loro, prendere) ___ il treno delle sei. => presero
@@ -71,6 +75,10 @@ entrada: ⟦250 horas en las que la gramática casi se acaba y empieza el estilo
 
 ⟦{Mica} es el *pas* catalán: niega algo que el otro da por supuesto. {Non sono mica scemo} = *no soc pas ximple*.¦{Mica} és el *pas* català: nega una cosa que l'altre dona per suposada. {Non sono mica scemo} = *no soc pas ximple*.⟧ [CA]
 
+:::tip FR
+⟦*C'est Marco qui a appelé* = {è Marco che ha chiamato}. *C'est à elle que…* = {è a lei che…}. La variante con {a} + infinitivo tiene un eco en *il est le seul à comprendre*.¦*C'est Marco qui a appelé* = {è Marco che ha chiamato}. *C'est à elle que…* = {è a lei che…}. La variant amb {a} + infinitiu té un ressò a *il est le seul à comprendre*.⟧
+:::
+
 ## ⟦Subjuntivo de autor¦Subjuntiu d'autor⟧ {#subjuntivo}
 
 - ⟦Oración sujeto antepuesta¦Oració subjecte anteposada⟧: {che sia difficile è vero}. ⟦Pospuesta, indicativo: {è vero che è difficile}.¦Posposada, indicatiu: {è vero che è difficile}.⟧ [N]
@@ -78,6 +86,10 @@ entrada: ⟦250 horas en las que la gramática casi se acaba y empieza el estilo
 - ⟦Relativa de requisito¦Relativa de requisit⟧: {cerco qualcuno che sappia il tedesco}. [=]
 - ⟦Fórmulas¦Fórmules⟧: {che io sappia} (⟦que yo sepa¦que jo sàpiga⟧), {costi quel che costi}, {comunque vada}, {chiunque sia}, {dovunque tu vada}.
 - ⟦Duda al inicio¦Dubte a l'inici⟧: {che sia già partito?} (⟦¿se habrá ido ya?¦deu haver marxat ja?⟧). [N]
+
+:::tip FR
+⟦El superlativo con subjuntivo es el mismo: *le plus beau livre que j'aie lu*. Y {che io sappia} es *que je sache*.¦El superlatiu amb subjuntiu és el mateix: *le plus beau livre que j'aie lu*. I {che io sappia} és *que je sache*.⟧
+:::
 
 ## ⟦Alterados: el tamaño y el cariño¦Alterats: la mida i l'afecte⟧ {#alterados}
 
@@ -130,6 +142,10 @@ entrada: ⟦250 horas en las que la gramática casi se acaba y empieza el estilo
 
 ⟦{Ciò non toglie che} pide subjuntivo; {è pur vero che}, indicativo.¦{Ciò non toglie che} demana subjuntiu; {è pur vero che}, indicatiu.⟧
 
+:::tip FR
+⟦El condicional de rumor también es francés: *le ministre aurait signé* = {il ministro avrebbe firmato}. Y {ne apprezzo il silenzio} = *j'en apprécie le silence*.¦El condicional de rumor també és francès: *le ministre aurait signé* = {il ministro avrebbe firmato}. I {ne apprezzo il silenzio} = *j'en apprécie le silence*.⟧
+:::
+
 ## ⟦Modismos con historia¦Modismes amb història⟧ {#modismos}
 
 | IT | ES | CA |
@@ -166,6 +182,10 @@ entrada: ⟦250 horas en las que la gramática casi se acaba y empieza el estilo
 | peraltro | ⟦por otra parte, además¦d'altra banda, a més⟧ | — |
 | puntuale | ⟦puntual; preciso¦puntual; precís⟧ | isolato ⟦(caso puntual)¦(cas puntual)⟧ |
 | demandare | ⟦delegar¦delegar⟧ | fare causa ⟦(demandar)¦(demandar)⟧ |
+
+:::tip EN
+⟦Aquí engaña mucho: {casuale} no es *casual* ({informale}), {sensibile} no es *sensible* ({ragionevole}), {fabbrica} no es *fabric* ({tessuto}), {morbido} no es *morbid* ({morboso}): es «blando, suave».¦Aquí enganya molt: {casuale} no és *casual* ({informale}), {sensibile} no és *sensible* ({ragionevole}), {fabbrica} no és *fabric* ({tessuto}), {morbido} no és *morbid* ({morboso}): és «tou, suau».⟧
+:::
 
 ## ⟦Italias que oirás¦Itàlies que sentiràs⟧ {#variedades}
 

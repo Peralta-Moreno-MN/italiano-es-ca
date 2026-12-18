@@ -35,6 +35,10 @@ entrada: ⟦En 45 horas pasas de frases sueltas a contar tu vida: lo que hiciste
 
 ⟦**Con verbo modal** decide el segundo verbo: {ho dovuto lavorare}, {sono dovuta uscire}. En la lengua hablada oirás también {ho dovuto uscire}, y es correcto.¦**Amb verb modal** decideix el segon verb: {ho dovuto lavorare}, {sono dovuta uscire}. En la llengua parlada sentiràs també {ho dovuto uscire}, i és correcte.⟧
 
+:::tip FR
+⟦Los verbos con *être* (*aller, venir, partir, rester, naître, mourir…*) y todos los reflexivos llevan {essere}. El italiano añade otros donde el francés usa *avoir*: {sono stato} (*j'ai été*), {mi è piaciuto} (*ça m'a plu*), {è durato} (*ça a duré*), {è costato} (*ça a coûté*).¦Els verbs amb *être* (*aller, venir, partir, rester, naître, mourir…*) i tots els reflexius porten {essere}. L'italià n'hi afegeix d'altres on el francès fa servir *avoir*: {sono stato} (*j'ai été*), {mi è piaciuto} (*ça m'a plu*), {è durato} (*ça a duré*), {è costato} (*ça a coûté*).⟧
+:::
+
 ### ⟦Concordancia con avere: solo tras lo, la, li, le, ne¦Concordança amb avere: només després de lo, la, li, le, ne⟧ [CA]
 
 ⟦Es la concordancia que el catalán cuidado aún hace: *les claus, les he trobades*.¦És la concordança que el català acurat encara fa: *les claus, les he trobades*.⟧
@@ -122,6 +126,10 @@ Anna se ha quedado en casa / L'Anna s'ha quedat a casa => anna è rimasta a casa
 | Non ci vedo, non ci sento. | No veo, no oigo | No hi veig, no hi sento |
 | Ci sto. | Me apunto, de acuerdo | M'hi apunto |
 
+:::tip FR
+⟦{Me lo dà} = *il me le donne*, mismo orden. Con la tercera persona se invierte: *je le lui donne*, pero {glielo do}, con la persona delante.¦{Me lo dà} = *il me le donne*, mateix ordre. Amb la tercera persona s'inverteix: *je le lui donne*, però {glielo do}, amb la persona al davant.⟧
+:::
+
 :::drill comb ⟦Pronombres combinados¦Pronoms combinats⟧
 Te lo digo mañana / T'ho dic demà => te lo dico domani
 Se la doy (la llave, a Marco) / L'hi dono (la clau, al Marco) => gliela do
@@ -150,6 +158,10 @@ Se tarda una hora / Es triga una hora => ci vuole un'ora
 - ⟦Suposición: {saranno le otto}, {sarà a casa}. Es el *serán las ocho* del español, no el *deuen ser* del catalán. [ES]¦Suposició: {saranno le otto}, {sarà a casa}. És el *serán las ocho* castellà; el *deuen ser* català es diu així. També existeix {devono essere le otto}. [ES]⟧
 - ⟦Estar a punto de = {stare per}: {sto per uscire}. [N]¦Estar a punt de = {stare per}: {sto per uscire}. [N]⟧
 - ⟦«Cuando llegue» = {quando arriverò}, con futuro. [!] Lo trabajas a fondo en el módulo 3.¦«Quan arribi» = {quando arriverò}, amb futur. [!] Ho treballes a fons al mòdul 3.⟧
+
+:::tip FR
+⟦El francés también tiene e en el futuro: *je parlerai, tu parleras* → {parlerò}, {parlerai}. Piensa en él y no dirás ~~parlarò~~.¦El francès també té e en el futur: *je parlerai, tu parleras* → {parlerò}, {parlerai}. Pensa-hi i no diràs ~~parlarò~~.⟧
+:::
 
 ## ⟦Imperativo¦Imperatiu⟧ {#imperativo}
 
@@ -189,6 +201,10 @@ Pagaremos nosotros / Pagarem nosaltres => pagheremo noi
 
 {Migliore} / {peggiore} ⟦son adjetivos (mejor, peor)¦són adjectius (millor, pitjor)⟧; {meglio} / {peggio} ⟦son adverbios¦són adverbis⟧: {il vino è migliore}, {oggi sto meglio}. ⟦Tus lenguas usan la misma palabra para ambos.¦Les teves llengües fan servir la mateixa paraula per a tots dos.⟧ [!]
 
+:::tip FR
+⟦{Meglio} y {migliore} se reparten como *mieux* y *meilleur*. Y {più di cento euro} es *plus de cent euros*. Pero entre dos personas el francés dice *que* y el italiano {di}.¦{Meglio} i {migliore} es reparteixen com *mieux* i *meilleur*. I {più di cento euro} és *plus de cent euros*. Però entre dues persones el francès diu *que* i l'italià {di}.⟧
+:::
+
 ### ⟦Bello, quello, buono cambian de forma¦Bello, quello, buono canvien de forma⟧ [N]
 
 ⟦{Bello} y {quello} delante del nombre imitan al artículo determinado; {buono}, a {un}.¦{Bello} i {quello} davant del nom imiten l'article determinat; {buono}, {un}.⟧
@@ -207,6 +223,14 @@ Pagaremos nosotros / Pagarem nosaltres => pagheremo noi
 - {ogni giorno} (⟦cada día, invariable¦cada dia, invariable⟧), {tutti i giorni}, {nessuno} (⟦nadie, ningún¦ningú, cap⟧).
 - ⟦Partitivo¦Partitiu⟧: {vorrei del pane}, {dell'acqua}, {un po' di vino}. ⟦Sustituye al nombre a secas de tus lenguas, pero puedes omitirlo.¦Substitueix el nom sol de les teves llengües, però el pots ometre.⟧ [N]
 
+:::tip FR
+⟦El partitivo es el mismo: {del pane} = *du pain*, {dell'acqua} = *de l'eau*, {dei libri} = *des livres*. La diferencia es que en italiano casi siempre puedes quitarlo, y en frase negativa se quita: {non bevo vino}.¦El partitiu és el mateix: {del pane} = *du pain*, {dell'acqua} = *de l'eau*, {dei libri} = *des livres*. La diferència és que en italià gairebé sempre el pots treure, i en frase negativa es treu: {non bevo vino}.⟧
+:::
+
+:::tip EN
+⟦{Questo} y {quello} son *this* y *that*: dos distancias, no tres.¦{Questo} i {quello} són *this* i *that*: dues distàncies, com en català.⟧
+:::
+
 ## ⟦Preposiciones, segunda vuelta¦Preposicions, segona volta⟧ {#preposiciones}
 
 | ⟦Idea¦Idea⟧ | IT | ES | CA |
@@ -223,6 +247,10 @@ Pagaremos nosotros / Pagarem nosaltres => pagheremo noi
 | ⟦Agente¦Agent⟧ | scritto da Calvino | por Calvino | per Calvino |
 
 ⟦Dos pistas: si algo *parte de* un punto (tiempo, lugar, persona, causa), suele ser {da}. Si algo *pertenece o está hecho de*, es {di}.¦Dues pistes: si alguna cosa *parteix d'*un punt (temps, lloc, persona, causa), sol ser {da}. Si alguna cosa *pertany o està feta de*, és {di}.⟧
+
+:::tip FR
+⟦{Qualcosa di buono} es calcado a *quelque chose de bon*, y {qualcosa da mangiare}, a *quelque chose à manger*. {Passare a prendere} es *passer prendre*.¦{Qualcosa di buono} és calcat a *quelque chose de bon*, i {qualcosa da mangiare}, a *quelque chose à manger*. {Passare a prendere} és *passer prendre*.⟧
+:::
 
 ## ⟦Vocabulario que te hará tropezar¦Vocabulari que et farà ensopegar⟧ {#vocabulario}
 

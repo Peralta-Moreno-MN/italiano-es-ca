@@ -11,6 +11,7 @@ Marcas propias:
   :::drill id Título ... :::   líneas "enunciado => respuesta | alternativa"
   :::dialogo Título ... :::    líneas "Inicial | frase"
   :::pares ... :::             pares mínimos "pala palla"
+  :::tip FR ... :::  (o EN)  consejo para quien sabe francés o inglés
   :::lista id ... :::          casillas que se recuerdan
 """
 import html, pathlib, re
@@ -59,6 +60,10 @@ def bloque(m):
         return (f'\n<div class="pares" data-p="{esc(";".join(cuerpo))}"><h4>⟦Entrena el oído: ¿cuál suena?¦Entrena l’oïda: quina sona?⟧</h4>'
                 '<p class="botones"><button type="button" class="play">⟦Escuchar¦Escolta⟧</button><button type="button" class="op"></button><button type="button" class="op"></button></p>'
                 '<p class="fb" aria-live="polite">⟦Pulsa Escuchar y elige una de las dos.¦Prem Escolta i tria una de les dues.⟧</p></div>\n')
+    if tipo == "tip":
+        quien = {"FR": "⟦Si sabes francés¦Si saps francès⟧", "EN": "⟦Si sabes inglés¦Si saps anglès⟧"}[resto]
+        txt = re.sub(r"[*](.+?)[*]", r'<em lang="%s">\1</em>' % resto.lower(), esc(" ".join(cuerpo), quote=False))
+        return f'\n<aside class="tip"><b>{lengua(quien, idioma)}</b><p>{txt}</p></aside>\n'
     if tipo == "lista":
         filas = "".join(f'<li><input type="checkbox" id="{resto}-{n}"><label for="{resto}-{n}">{enf(l)}</label></li>' for n, l in enumerate(cuerpo))
         return f'\n<ul class="lista">{filas}</ul>\n'

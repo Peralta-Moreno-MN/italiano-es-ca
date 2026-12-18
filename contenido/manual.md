@@ -64,6 +64,49 @@ entrada: ⟦La referencia rápida del curso. Búscala cuando dudes, no para estu
 | ⟦Tras «después de»¦Després de «després de»⟧ | ~~dopo di mangiare~~ | dopo aver mangiato | 4 |
 | ⟦Relativa con superlativo¦Relativa amb superlatiu⟧ | ~~il più bello che ho visto~~ (⟦coloquial¦col·loquial⟧) | il più bello che abbia visto | 5 |
 
+## ⟦Si además sabes francés o inglés¦Si a més saps francès o anglès⟧ {#extra}
+
+⟦El francés ayuda mucho, y sobre todo en la tabla anterior: acierta en varios puntos donde el español y el catalán fallan juntos. El inglés ayuda poco en gramática, algo en sonidos, y pone trampas en el vocabulario culto.¦El francès ajuda molt, i sobretot a la taula anterior: encerta en diversos punts on el castellà i el català fallen junts. L'anglès ajuda poc en gramàtica, una mica en sons, i para trampes en el vocabulari culte.⟧
+
+| ⟦Tema¦Tema⟧ | IT | FR | ⟦¿Te sirve?¦Et serveix?⟧ |
+|---|---|---|---|
+| ⟦Auxiliar¦Auxiliar⟧ | Sono andata. | Je suis allée. | ⟦Sí, casi siempre¦Sí, gairebé sempre⟧ |
+| ⟦Ciudad y país¦Ciutat i país⟧ | a Roma, in Italia | à Rome, en Italie | ⟦Sí¦Sí⟧ |
+| ⟦A casa de¦A casa de⟧ | Vado da Marta. | Je vais chez Marta. | ⟦Sí¦Sí⟧ |
+| ⟦Desde hace¦Des de fa⟧ | Vivo qui da due anni. | J'habite ici depuis deux ans. | ⟦Sí¦Sí⟧ |
+| ne, ci | Ne voglio. Ci vado. | J'en veux. J'y vais. | ⟦Sí¦Sí⟧ |
+| ⟦Edad, hambre¦Edat, gana⟧ | Ho fame. | J'ai faim. | ⟦Sí¦Sí⟧ |
+| ⟦Partitivo¦Partitiu⟧ | del pane | du pain | ⟦Sí¦Sí⟧ |
+| ⟦Futuro con e¦Futur amb e⟧ | parlerò | je parlerai | ⟦Sí¦Sí⟧ |
+| ⟦Cuando + futuro¦Quan + futur⟧ | quando arriverai | quand tu arriveras | ⟦Sí¦Sí⟧ |
+| ⟦Orden indirecta¦Ordre indirecta⟧ | Digli di venire. | Dis-lui de venir. | ⟦Sí¦Sí⟧ |
+| ⟦Echar de menos¦Trobar a faltar⟧ | Mi manchi. | Tu me manques. | ⟦Sí¦Sí⟧ |
+| ⟦Después de¦Després de⟧ | dopo aver mangiato | après avoir mangé | ⟦Sí¦Sí⟧ |
+| ⟦Origen¦Origen⟧ | Vengo da Girona. | Je viens de Gérone. | ⟦No¦No⟧ |
+| ⟦Comparar¦Comparar⟧ | più alto di me | plus grand que moi | ⟦No¦No⟧ |
+| ⟦Opinión¦Opinió⟧ | Penso che sia vero. | Je pense que c'est vrai. | ⟦No¦No⟧ |
+| ⟦Hipótesis¦Hipòtesi⟧ | se avessi saputo | si j'avais su | ⟦No¦No⟧ |
+| ⟦Futuro en el pasado¦Futur en el passat⟧ | ha detto che sarebbe venuto | il a dit qu'il viendrait | ⟦No¦No⟧ |
+
+### ⟦Falsos amigos del inglés y del francés¦Falsos amics de l'anglès i del francès⟧ [!]
+
+| IT | ⟦Significa¦Significa⟧ | ⟦No es¦No és⟧ | ⟦Para eso se dice¦Per a això es diu⟧ |
+|---|---|---|---|
+| libreria | ⟦librería¦llibreria⟧ | *library* | biblioteca |
+| parenti | ⟦parientes¦parents⟧ | *parents* | genitori |
+| camera | ⟦habitación¦habitació⟧ | *camera* | macchina fotografica |
+| attualmente | ⟦ahora¦ara⟧ | *actually* | in realtà |
+| eventualmente | ⟦si se da el caso¦si s'escau⟧ | *eventually* | alla fine |
+| educato | ⟦bien educado¦ben educat⟧ | *educated* | istruito |
+| argomento | ⟦tema¦tema⟧ | *argument* | discussione, lite |
+| fabbrica | ⟦fábrica¦fàbrica⟧ | *fabric* | tessuto |
+| morbido | ⟦blando, suave¦tou, suau⟧ | *morbid* | morboso |
+| fermare | ⟦parar¦aturar⟧ | *fermer* | chiudere |
+| salire | ⟦subir¦pujar⟧ | *salir* (⟦ensuciar¦embrutar⟧) | sporcare |
+| gara | ⟦competición¦competició⟧ | *gare* | stazione |
+| timbro | ⟦sello (de tampón)¦segell (de tampó)⟧ | *timbre* | francobollo |
+| cantina | ⟦bodega¦celler⟧ | *cantine* | mensa |
+
 ## ⟦Fonética crítica¦Fonètica crítica⟧ {#fonetica}
 
 | ⟦Rasgo¦Tret⟧ | ⟦Desde el español¦Des del castellà⟧ | ⟦Desde el catalán¦Des del català⟧ | IT |

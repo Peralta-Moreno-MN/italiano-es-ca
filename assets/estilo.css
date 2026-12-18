@@ -61,6 +61,8 @@ th.h-it{border-color:var(--azul)}th.h-es{border-color:var(--es)}th.h-ca{border-c
 td{border-bottom:1px solid var(--raya);padding:9px 14px 9px 0;vertical-align:top}
 .tapado td.it:not(.vista) i{background:var(--suave);color:transparent;border-radius:4px}.tapado td.it:not(.vista) i:hover{text-decoration:none}
 
+.tip{display:grid;grid-template-columns:150px 1fr;gap:4px 20px;margin:16px 0;padding:14px 18px;background:var(--suave);border-radius:8px}
+.tip b{line-height:1.6}.tip p{margin:0}.tip em{white-space:normal}
 .drill,.pares,.dialogo{margin:32px 0;padding:clamp(18px,3vw,30px);border:2px solid var(--azul);border-radius:8px}
 .drill ol{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 28px}
 .drill li{display:flex;flex-direction:column;justify-content:end}.drill label{margin-bottom:6px;line-height:1.35}
@@ -89,7 +91,7 @@ footer{background:var(--campo);color:#fff;padding-block:30px}footer a{color:#fff
 
 @media(max-width:860px){.fase{grid-template-columns:1fr}.fase header{display:flex;justify-content:space-between;align-items:baseline;gap:12px}}
 @media(max-width:760px){.barra{flex-direction:column-reverse;align-items:stretch}.idiomas{align-self:end}}
-@media(max-width:600px){
+@media(max-width:600px){.tip{grid-template-columns:1fr}
 .plano.w{display:none}.plano.m{display:block;max-width:380px;margin:auto}
 .ritmo dl{grid-template-columns:1fr}.ritmo dl div{display:flex;justify-content:space-between;align-items:baseline}
 table{font-size:16px}td,th{padding-right:10px}.ancha table{width:max-content;min-width:100%}.ancha td{max-width:210px}}

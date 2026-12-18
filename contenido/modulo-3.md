@@ -66,6 +66,10 @@ entrada: ⟦En 80 horas dejas de hablar solo de hechos. Aquí aparecen las prime
 
 ⟦**Para el futuro** tras {penso che}, usa el futuro de indicativo: {penso che verrà}.¦**Per al futur** després de {penso che}, fes servir el futur d'indicatiu: {penso che verrà}.⟧ [=]
 
+:::tip FR
+⟦Resuelve dos filas de la tabla: *quand tu arriveras* = {quando arriverai}, y *fais comme tu veux* = {fai come vuoi}. No ayuda con la opinión: *je pense que c'est vrai* va en indicativo, como en tus lenguas.¦Resol dues files de la taula: *quand tu arriveras* = {quando arriverai}, i *fais comme tu veux* = {fai come vuoi}. No ajuda amb l'opinió: *je pense que c'est vrai* va en indicatiu, com en les teves llengües.⟧
+:::
+
 ### ⟦Mismo sujeto: di + infinitivo¦Mateix subjecte: di + infinitiu⟧ [N]
 
 | ES | CA | IT |
@@ -112,6 +116,14 @@ Bisogna che noi (dire) ___ la verità. => diciamo
 - ⟦{Cui} es el *què / qui* catalán detrás de preposición, para personas y cosas. Sin artículo: ~~la casa nella che vivo~~. [CA]¦{Cui} és el *què / qui* català darrere de preposició, per a persones i coses. Sense article: ~~la casa nella che vivo~~. [CA]⟧
 - ⟦{Il cui} = cuyo, con el artículo de lo poseído. [ES]¦{Il cui} = *cuyo* castellà, amb l'article de la cosa posseïda. [ES]⟧
 - ⟦En registro cuidado, {il quale}, {la quale}: {la ragione per la quale}. Es *el qual*. [CA]¦En registre acurat, {il quale}, {la quale}: {la ragione per la quale}. És *el qual*. [CA]⟧
+
+:::tip FR
+⟦{Quello che dici} es *ce que tu dis*, y {di cui} suele ser *dont*: {il libro di cui parlo} = *le livre dont je parle*.¦{Quello che dici} és *ce que tu dis*, i {di cui} sol ser *dont*: {il libro di cui parlo} = *le livre dont je parle*.⟧
+:::
+
+:::tip EN
+⟦{Con cui} funciona como *with whom, with which*, y {i cui libri} como *whose books*. El inglés puede dejar la preposición al final; el italiano, nunca.¦{Con cui} funciona com *with whom, with which*, i {i cui libri} com *whose books*. L'anglès pot deixar la preposició al final; l'italià, mai.⟧
+:::
 
 ## ⟦Si: hablar de la gente en general¦Si: parlar de la gent en general⟧ {#si}
 
@@ -166,6 +178,10 @@ Bisogna che noi (dire) ___ la verità. => diciamo
 
 ⟦**Sin preposición donde tú la pones**¦**Sense preposició on tu la poses**⟧: {sognare qualcuno} o {sognare di} ⟦(soñar con)¦(somiar)⟧, {sposare qualcuno} ⟦(casarse con)¦(casar-se amb)⟧, {ringraziare qualcuno}, {aspettare qualcuno}. ⟦**Con otra**¦**Amb una altra**⟧: {innamorarsi di}, {entrare in}, {partecipare a}, {occuparsi di}, {fidarsi di}, {abituarsi a}, {accorgersi di}.
 
+:::tip FR
+⟦{Digli di venire} es *dis-lui de venir*. Y casi todo el régimen coincide: *commencer à, continuer à, réussir à, aider à*; *finir de, cesser de, décider de, promettre de*. Excepción: *essayer de*, pero {provare a}.¦{Digli di venire} és *dis-lui de venir*. I gairebé tot el règim coincideix: *commencer à, continuer à, réussir à, aider à*; *finir de, cesser de, décider de, promettre de*. Excepció: *essayer de*, però {provare a}.⟧
+:::
+
 :::drill reg ⟦Régimen: traduce¦Règim: tradueix⟧
 He dejado de fumar / He deixat de fumar => ho smesso di fumare
 Intento entender / Intento entendre => cerco di capire | provo a capire
@@ -211,6 +227,14 @@ Lo que dices es verdad / El que dius és veritat => quello che dici è vero | ci
 | noioso | ⟦aburrido¦avorrit⟧ | fastidioso ⟦(enojoso)¦(enutjós)⟧ |
 | fastidio | ⟦molestia¦molèstia⟧ | noia ⟦(aburrimiento)¦(avorriment)⟧ |
 | noia | ⟦aburrimiento¦avorriment⟧ | ragazza ⟦(noia catalana)¦(noia)⟧ |
+
+:::tip FR
+⟦{Attendere} es *attendre* y {noia} tiene el sentido de *ennui*. Pero {fermare} es parar, no *fermer* ({chiudere}), y {regalare} es regalar, no *régaler*.¦{Attendere} és *attendre* i {noia} té el sentit d'*ennui*. Però {fermare} és aturar, no *fermer* ({chiudere}), i {regalare} és regalar, no *régaler*.⟧
+:::
+
+:::tip EN
+⟦{Pretendere} es exigir, no *pretend* ({fingere}). {Attendere} es esperar, no *attend* ({frequentare}, {assistere a}). {Annoiare} es aburrir, no *annoy* ({dare fastidio}).¦{Pretendere} és exigir, no *pretend* ({fingere}). {Attendere} és esperar, no *attend* ({frequentare}, {assistere a}). {Annoiare} és avorrir, no *annoy* ({dare fastidio}).⟧
+:::
 
 ## ⟦Diez calcos de nivel B1¦Deu calcs de nivell B1⟧ {#calcos}
 
