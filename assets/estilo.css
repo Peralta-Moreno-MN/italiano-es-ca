@@ -3,8 +3,8 @@
 @font-face{font-family:"Titillium Web";font-weight:700;font-display:swap;src:url(titillium-700.woff2) format("woff2")}
 :root{color-scheme:light dark;
 --bg:light-dark(#f7fbf8,#0f1612);--ink:light-dark(#15211a,#e9f1ec);--sub:light-dark(#47564c,#a9b9af);--raya:light-dark(#d0e0d5,#2a3a31);
---verde:light-dark(#00703c,#7fd9a3);--campo:light-dark(#c9ead4,#14392a);--sobre:light-dark(#123322,#eaf6ee);--boton:light-dark(#00703c,#1a7a4a);--suave:light-dark(#e2f3e8,#1a2a21);
---rojo:light-dark(#c21f28,#ff9088);--bien:light-dark(#00703c,#7fd9a3);--es:#f2935c;--ca:#f7ca36}
+--verde:light-dark(#00703c,#7fd9a3);--campo:light-dark(#dcf0e3,#14392a);--sobre:light-dark(#123322,#eaf6ee);--boton:light-dark(#00703c,#1a7a4a);--suave:light-dark(#e2f3e8,#1a2a21);
+--rojo:light-dark(#c21f28,#ff9088);--bien:light-dark(#00703c,#7fd9a3);--es:#e9967c;--ca:#edcb7d;--linea:light-dark(#1d7a4c,#63bd8c)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Titillium Web","Segoe UI",sans-serif;overflow-x:clip}
@@ -29,8 +29,8 @@ main>section+section{border-top:1px solid var(--raya)}
 .cabecera header{padding-top:24px}.entrada{font-size:20px;max-width:60ch;margin:16px 0 0}
 .dibujo{margin-top:28px}.dibujo p{font-size:15px;margin:8px 0 0}
 .plano{display:block;width:100%;height:auto}.plano.m{display:none}
-.plano .es{fill:var(--es)}.plano .ca{fill:var(--ca)}.plano .it{stroke:#008c45;stroke-width:14;fill:none}
-.plano circle{fill:#fff;stroke:#008c45;stroke-width:7}.plano .f{stroke:var(--sobre);stroke-width:2}
+.plano .es,.plano .ca{stroke:var(--campo);stroke-width:6}.plano .es{fill:var(--es)}.plano .ca{fill:var(--ca)}.plano .it{stroke:var(--linea);stroke-width:14;stroke-linecap:round;fill:none}
+.plano circle{fill:var(--bg);stroke:var(--linea);stroke-width:7}.plano .f{stroke:var(--sobre);stroke-width:2}
 .plano text{fill:var(--sobre);font-size:21px}.plano .l{font-weight:700;font-size:23px}.plano .n{font-weight:700;font-size:36px;text-anchor:middle}
 .plano .h,.plano .c{text-anchor:middle}.plano .e{text-anchor:end}.plano .s{text-anchor:start}
 .cta,button{display:inline-block;font-family:inherit;font-size:17px;font-weight:600;line-height:1.2;min-height:44px;padding:12px 18px;border-radius:6px;border:0;cursor:pointer}
