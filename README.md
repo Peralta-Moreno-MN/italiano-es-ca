@@ -17,17 +17,3 @@ Seis módulos con ejercicios que se corrigen solos y prueba de nivel, manual de 
 ## Créditos
 
 Idea, enfoque y decisiones: [Peralta-Moreno-MN](https://github.com/Peralta-Moreno-MN). Textos, ejercicios, diseño y código: hechos conversando con [Claude](https://claude.ai), la inteligencia artificial de Anthropic.
-
-<details>
-<summary>Cómo editar el curso</summary>
-
-Cada página tiene una sola fuente en `contenido/`, con las dos lenguas juntas: `⟦castellano¦català⟧`. La web de `docs/` se genera, así que no edites sus `.html` a mano:
-
-```
-pip install markdown
-python3 build.py
-```
-
-Las demás marcas (`{italiano}`, `[CA]`, `:::drill`) se explican al principio de `build.py`.
-
-</details>
