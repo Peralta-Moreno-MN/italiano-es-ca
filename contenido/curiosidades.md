@@ -92,12 +92,12 @@ entrada: ⟦Historias cortas para descansar sin dejar de aprender. Van del A1 al
 :::
 
 :::curio ⟦La bancarrota era un banco roto¦La bancarrota era un banc trencat⟧
-⟦{Bancarotta} es «banco roto»: la tradición cuenta que al cambista que no podía pagar le rompían la mesa de trabajo. De ese mismo {banco} viene el banco donde tienes la cuenta.¦{Bancarotta} és «banc trencat»: la tradició explica que al canvista que no podia pagar li trencaven la taula de treball. D'aquest mateix {banco} ve el banc on tens el compte.⟧
+⟦{Bancarotta} es «banco roto». La tradición cuenta que al cambista que no podía pagar le rompían la mesa de trabajo, aunque la palabra compuesta parece haberse formado en francés, en el siglo XVI. De ese mismo {banco} viene el banco donde tienes la cuenta.¦{Bancarotta} és «banc trencat». La tradició explica que al canvista que no podia pagar li trencaven la taula de treball, tot i que la paraula composta sembla que es va formar en francès, al segle XVI. D'aquest mateix {banco} ve el banc on tens el compte.⟧
 ⟦{La banca} es la entidad; {il banco}, el pupitre o el mostrador.¦{La banca} és l'entitat; {il banco}, el pupitre o el taulell.⟧
 :::
 
 :::curio ⟦Un subjuntivo escondido en una palabrota¦Un subjuntiu amagat en un renec⟧
-⟦{Mannaggia!} viene del napolitano *mal n'aggia*, «mal haya». Es un deseo en subjuntivo que se ha quedado congelado.¦{Mannaggia!} ve del napolità *mal n'aggia*, «mal n'hagi». És un desig en subjuntiu que ha quedat congelat.⟧
+⟦{Mannaggia!} esconde {aggia}, forma antigua y meridional de {abbia}. Hay dos hipótesis: *mal n'aggia*, «mal haya», o *malannaggia*, «tenga una desgracia». En las dos es un deseo en subjuntivo que se ha quedado congelado.¦{Mannaggia!} amaga {aggia}, forma antiga i meridional d'{abbia}. Hi ha dues hipòtesis: *mal n'aggia*, «mal n'hagi», o *malannaggia*, «tingui una desgràcia». En totes dues és un desig en subjuntiu que ha quedat congelat.⟧
 ⟦Suave y apta para todos los públicos: {mannaggia, ho perso il treno!}¦Suau i apta per a tots els públics: {mannaggia, ho perso il treno!}⟧
 :::
 
@@ -161,6 +161,6 @@ entrada: ⟦Historias cortas para descansar sin dejar de aprender. Van del A1 al
 :::
 
 :::curio ⟦El trato de usted que prohibió una dictadura¦El tractament de vostè que va prohibir una dictadura⟧
-⟦En 1938 el fascismo quiso desterrar {Lei} e imponer {voi}, con el argumento de que {Lei} era servil y extranjero. No cuajó, y hoy {Lei} es la norma; {voi} a una sola persona sobrevive en el sur.¦El 1938 el feixisme va voler desterrar {Lei} i imposar {voi}, amb l'argument que {Lei} era servil i estranger. No va quallar, i avui {Lei} és la norma; {voi} a una sola persona sobreviu al sud.⟧
+⟦En 1938 el fascismo quiso desterrar {Lei} e imponer {voi}, con el argumento de que {Lei} era extranjero y poco viril. No cuajó, y hoy {Lei} es la norma; {voi} a una sola persona sobrevive en el sur.¦El 1938 el feixisme va voler desterrar {Lei} i imposar {voi}, amb l'argument que {Lei} era estranger i poc viril. No va quallar, i avui {Lei} és la norma; {voi} a una sola persona sobreviu al sud.⟧
 ⟦Si un señor mayor de Nápoles te dice {voi}, te está hablando con respeto.¦Si un senyor gran de Nàpols et diu {voi}, t'està parlant amb respecte.⟧
 :::

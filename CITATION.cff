@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si usas o adaptas este curso, cítalo así."
+title: "Italiano desde el español y el catalán"
+abstract: "Curso abierto de italiano, del A1 al C2, para quien ya habla español y catalán."
+type: dataset
+authors:
+  - name: "Peralta-Moreno-MN"
+url: "https://peralta-moreno-mn.github.io/italiano-es-ca/"
+repository-code: "https://github.com/Peralta-Moreno-MN/italiano-es-ca"
+license: CC-BY-SA-4.0
+date-released: "2026-12-19"
