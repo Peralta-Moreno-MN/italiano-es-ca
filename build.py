@@ -171,7 +171,9 @@ def construir(fuente, nombre, l):
 {cuerpo}
 </main>
 {sigue}
-<footer><p>⟦Curso abierto y gratuito. El audio lo genera la voz italiana de tu dispositivo: sirve para practicar, pero para una duda fina consulta el¦Curs obert i gratuït. L'àudio el genera la veu italiana del teu dispositiu: serveix per practicar, però per a un dubte fi consulta el⟧ <a href="https://www.dizionario.rai.it/">DOP ⟦de¦de⟧ la Rai</a>.</p></footer>
+<footer><p>⟦Curso abierto y gratuito. El audio lo genera la voz italiana de tu dispositivo: sirve para practicar, pero para una duda fina consulta el¦Curs obert i gratuït. L'àudio el genera la veu italiana del teu dispositiu: serveix per practicar, però per a un dubte fi consulta el⟧ <a href="https://www.dizionario.rai.it/">DOP ⟦de¦de⟧ la Rai</a>.</p>
+<p>⟦Puede contener errores y se ofrece sin garantías.¦Pot contenir errors i s'ofereix sense garanties.⟧ <a href="index.html#sobre">⟦Sobre este curso¦Sobre aquest curs⟧</a> · <a href="https://github.com/Peralta-Moreno-MN/italiano-es-ca/issues">⟦Avisar de un error¦Avisar d'un error⟧</a></p>
+<p>⟦Textos¦Textos⟧: <a rel="license" href="⟦https://creativecommons.org/licenses/by-sa/4.0/deed.es¦https://creativecommons.org/licenses/by-sa/4.0/deed.ca⟧">CC BY-SA 4.0</a>. ⟦Código¦Codi⟧: <a href="https://github.com/Peralta-Moreno-MN/italiano-es-ca/blob/main/LICENSE-CODE">MIT</a>.</p></footer>
 <p id="aviso" role="status" hidden></p>
 <script src="{raiz}assets/curso.js"></script>
 </body>
