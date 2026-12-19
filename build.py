@@ -11,6 +11,7 @@ Marcas propias:
   :::drill id Título ... :::   líneas "enunciado => respuesta | alternativa"
   :::dialogo Título ... :::    líneas "Inicial | frase"
   :::pares ... :::             pares mínimos "pala palla"
+  :::curio Título ... :::      curiosidad: la historia y, en la última línea, qué te llevas
   :::tip FR ... :::  (o EN)  consejo para quien sabe francés o inglés
   :::lista id ... :::          casillas que se recuerdan
 """
@@ -19,7 +20,7 @@ import markdown
 
 AQUI = pathlib.Path(__file__).parent
 PAGINAS = [("index.html", "index", "⟦Mapa¦Mapa⟧")] + [(f"modulo-{n}.md", f"modulo-{n}", l) for n, l in enumerate(("A1", "A2", "B1", "B2", "C1", "C2"), 1)] + [
-    ("manual.md", "manual", "Manual"), ("rutina.md", "rutina", "⟦Rutina¦Rutina⟧")]
+    ("manual.md", "manual", "Manual"), ("rutina.md", "rutina", "Rutina"), ("curiosidades.md", "curiosidades", "⟦Curiosidades¦Curiositats⟧")]
 TAGS = {"=": ("igual", "Igual"), "CA": ("ca", "⟦Puente catalán¦Pont català⟧"), "ES": ("es", "⟦Puente español¦Pont castellà⟧"),
         "!": ("trampa", "⟦Trampa¦Parany⟧"), "N": ("nuevo", "⟦Nuevo¦Nou⟧")}
 esc = html.escape
@@ -60,6 +61,9 @@ def bloque(m):
         return (f'\n<div class="pares" data-p="{esc(";".join(cuerpo))}"><h4>⟦Entrena el oído: ¿cuál suena?¦Entrena l’oïda: quina sona?⟧</h4>'
                 '<p class="botones"><button type="button" class="play">⟦Escuchar¦Escolta⟧</button><button type="button" class="op"></button><button type="button" class="op"></button></p>'
                 '<p class="fb" aria-live="polite">⟦Pulsa Escuchar y elige una de las dos.¦Prem Escolta i tria una de les dues.⟧</p></div>\n')
+    if tipo == "curio":
+        cur = lambda t: re.sub(r"[*](.+?)[*]", r"<em>\1</em>", esc(t, quote=False))
+        return f'\n<article class="curio"><h3>{cur(resto)}</h3>' + "".join(f"<p>{cur(x)}</p>" for x in cuerpo) + "</article>\n"
     if tipo == "tip":
         quien = {"FR": "⟦Si sabes francés¦Si saps francès⟧", "EN": "⟦Si sabes inglés¦Si saps anglès⟧"}[resto]
         txt = re.sub(r"[*](.+?)[*]", r'<em lang="%s">\1</em>' % resto.lower(), esc(" ".join(cuerpo), quote=False))
@@ -145,7 +149,8 @@ def construir(fuente, nombre, l):
     sitio = "⟦Italiano desde el español y el catalán¦Italià des del català i el castellà⟧"
     titulo = meta["h1"] if es_index else f'{meta["titulo"]} | {sitio}'
     pos = [n for _, n, _ in PAGINAS].index(nombre)
-    sigue = f'<p class="sigue"><a class="cta" href="{PAGINAS[pos + 1][1]}.html">⟦Siguiente¦Següent⟧: {PAGINAS[pos + 1][2]}</a></p>' if 0 < pos < len(PAGINAS) - 1 else ""
+    curio = f' <a href="curiosidades.html#{PAGINAS[pos][2].lower()}">⟦Descansa con las curiosidades de¦Descansa amb les curiositats de⟧ {PAGINAS[pos][2]}</a>' if 0 < pos < 7 else ""
+    sigue = f'<p class="sigue"><a class="cta" href="{PAGINAS[pos + 1][1]}.html">⟦Siguiente¦Següent⟧: {PAGINAS[pos + 1][2]}</a>{curio}</p>' if 0 < pos < len(PAGINAS) - 1 else ""
     doc = f"""<!DOCTYPE html>
 <html lang="{l}">
 <head>

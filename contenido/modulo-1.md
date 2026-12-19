@@ -1,7 +1,7 @@
 titulo: ⟦Módulo 1 · A1¦Mòdul 1 · A1⟧
 h1: ⟦El despegue: de cero a hablar en 25 horas¦L'enlairament: de zero a parlar en 25 hores⟧
 descripcion: ⟦Módulo A1 de italiano para bilingües de español y catalán. Sonido, conversión de palabras, gramática contrastiva, ejercicios corregidos y prueba de salida.¦Mòdul A1 d'italià per a bilingües de català i castellà. So, conversió de paraules, gramàtica contrastiva, exercicis corregits i prova de sortida.⟧
-entrada: ⟦Ya entiendes bastante italiano. Este módulo convierte esa comprensión en frases tuyas, bien pronunciadas y sin calcos. Toca cualquier palabra en azul para oírla.¦Ja entens força italià. Aquest mòdul converteix aquesta comprensió en frases teves, ben pronunciades i sense calcs. Toca qualsevol paraula en blau per sentir-la.⟧
+entrada: ⟦Ya entiendes bastante italiano. Este módulo convierte esa comprensión en frases tuyas, bien pronunciadas y sin calcos. Toca cualquier palabra en verde para oírla.¦Ja entens força italià. Aquest mòdul converteix aquesta comprensió en frases teves, ben pronunciades i sense calcs. Toca qualsevol paraula en verd per sentir-la.⟧
 
 ⟦## Empieza leyendo {#lectura}¦## Comença llegint {#lectura}⟧
 
