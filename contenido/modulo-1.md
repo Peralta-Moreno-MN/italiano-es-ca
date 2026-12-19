@@ -52,7 +52,7 @@ entrada: ⟦Ya entiendes bastante italiano. Este módulo convierte esa comprensi
 ⟦| sch + e, i | sk | schiena, maschile, schermo | [!] No es «sch» alemana |¦| sch + e, i | sk | schiena, maschile, schermo | [!] No és la «sch» alemanya |⟧
 ⟦| qu | kw | questo, quando, acqua | [CA] *quan, quatre*. Nunca la k de *queso* |¦| qu | kw | questo, quando, acqua | [CA] *quan, quatre*. Mai la k de *què* |⟧
 ⟦| z | ts o ds | grazie, pizza; zero, mezzo | [CA] *potser* y *dotze* |¦| z | ts o ds | grazie, pizza; zero, mezzo | [CA] *potser* i *dotze* |⟧
-| s entre vocales | s sonora | rosa, viso, esame | [CA] *rosa*, *casa* |
+| ⟦s entre vocales¦s entre vocals⟧ | s sonora | rosa, viso, esame | [CA] *rosa*, *casa* |
 ⟦| s + consonante | sin e delante | studente, Spagna, scuola | [!] Ni «estudente» ni «eschuola» |¦| s + consonant | sense e al davant | studente, Spagna, scuola | [!] Ni «estudente» ni «escuola» |⟧
 ⟦| v | v con labio y dientes | vino, vero, avere | [!] No es b. {vere} y {bere} son dos palabras |¦| v | v amb llavi i dents | vino, vero, avere | [!] No és b. {vere} i {bere} són dues paraules |⟧
 
@@ -553,7 +553,7 @@ El libro está en la mesa / El llibre és a la taula => il libro è sul tavolo |
 Nos vemos a las nueve / Ens veiem a les nou => ci vediamo alle nove
 :::
 
-## Gramática 4: lo, ne, ci {#pronombres}
+## ⟦Gramática 4: lo, ne, ci¦Gramàtica 4: lo, ne, ci⟧ {#pronombres}
 
 ⟦{Ne} y {ci} cuestan mucho a quien solo habla español. Tú los usas cada día: son *en* y *hi*.¦{Ne} i {ci} costen molt a qui només parla castellà. Tu els fas servir cada dia: són *en* i *hi*.⟧
 
